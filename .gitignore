@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python packaging
+.build/
+.dist/
+*.egg-info/
+
+# Unit test / coverage
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+
+# --- Flask / local runtime ---
+instance/
+*.log
+
+# --- ML artifacts ---
+# Trained artifacts (commonly regenerated)
+model.pkl
+vectorizer.pkl
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- IDE / Editor ---
+.vscode/
+*.code-workspace
+.idea/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Jupyter / IPython ---
+.ipython/
+
+
