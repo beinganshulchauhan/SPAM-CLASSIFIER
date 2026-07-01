@@ -81,7 +81,7 @@ Spam-Classification/
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/spam-classification.git
+git clone https://github.com/beinganshulchauhan/SPAM-CLASSIFIER/tree/main
 ```
 
 Move into the project folder:
@@ -179,7 +179,7 @@ This project is licensed under the MIT License.
 
 ## 👤 Author
 
-**Your Name**
+**ANSHUL CHAUHAN**
 
 GitHub:
-https://github.com/yourusername
+https://github.com/beinganshulchauhan
