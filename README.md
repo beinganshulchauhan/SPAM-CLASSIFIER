@@ -1,40 +1,185 @@
-# SMS Spam Classification Website
+# 📩 Spam Classification Project
 
-## Overview
-A simple web app to classify SMS messages as **Spam** or **Ham** using a pre-trained scikit-learn model and TF-IDF vectorizer.
+A Machine Learning based Spam Classification project that identifies whether a message/email is **Spam** or **Not Spam (Ham)** using Natural Language Processing (NLP) techniques and classification algorithms.
 
-**Features:**
-- 🔮 **Real-time SMS prediction** w/ confidence (MultinomialNB, 97% precision)
-- 📊 **Full EDA dashboard** (imbalance pie, stats, top words) - referenced from notebook
-- 📱 **Responsive tabs** (Predict | EDA)
-- ⚡ **AJAX + Chart.js** visuals
-- 🔧 **Fixed preprocessing** matching notebook transform_text
+## 🚀 Overview
 
-## Quick Start
-1. **Activate venv & install deps:** 
-   ```
-   venv\\Scripts\\activate
-   pip install -r requirements.txt
-   ```
-2. **Run the app:**
-   ```
-   python app.py
-   ```
-3. **Open browser:** http://localhost:5000
+This project processes text data, extracts meaningful features, and trains a machine learning model to classify messages into spam and legitimate categories.
 
-## Test Examples
-- **Spam:** "Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075over18's"
-- **Ham:** "Ok lar... Joking wif u oni..."
+The goal is to build an intelligent system that can automatically detect unwanted or malicious messages.
 
-## Files
-- `app.py` - Flask backend (loads model.pkl, vectorizer.pkl)
-- `templates/index.html` - Frontend form
-- `static/css/style.css` - Styling
-- `static/js/script.js` - AJAX logic
-- `model.pkl`, `vectorizer.pkl` - Trained model
+## ✨ Features
 
-## Troubleshooting
-- Model load error? Check joblib/scikit-learn versions.
-- Port busy? Kill processes or change port in app.py.
+* 📧 Spam vs Ham message classification
+* 📝 Text preprocessing and cleaning
+* 🔤 Natural Language Processing (NLP)
+* 📊 Feature extraction using text vectorization
+* 🤖 Machine Learning model training
+* 📈 Model evaluation and performance analysis
+* ⚡ Fast prediction on new messages
 
-Built with Flask + scikit-learn.
+## 🛠️ Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* NLTK
+* Matplotlib
+* Seaborn
+* Jupyter Notebook
+
+## 🧠 Machine Learning Workflow
+
+1. Data Collection
+
+2. Data Cleaning
+
+3. Text Preprocessing
+
+   * Lowercasing
+   * Removing special characters
+   * Removing stopwords
+   * Stemming/Lemmatization
+
+4. Feature Extraction
+
+   * Bag of Words
+   * TF-IDF Vectorization
+
+5. Model Training
+
+   * Naive Bayes / Logistic Regression / Other classifiers
+
+6. Model Evaluation
+
+## 📂 Project Structure
+
+```
+Spam-Classification/
+│
+├── data/
+│   └── spam.csv
+│
+├── notebooks/
+│   └── spam_classification.ipynb
+│
+├── models/
+│   └── trained_model.pkl
+│
+├── src/
+│   ├── preprocessing.py
+│   └── prediction.py
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/spam-classification.git
+```
+
+Move into the project folder:
+
+```bash
+cd spam-classification
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate environment:
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Linux/macOS:
+
+```bash
+source venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## ▶️ Run the Project
+
+Run the notebook:
+
+```bash
+jupyter notebook
+```
+
+or run the prediction script:
+
+```bash
+python prediction.py
+```
+
+## 📊 Model Evaluation
+
+The model is evaluated using:
+
+* Accuracy
+* Precision
+* Recall
+* F1 Score
+* Confusion Matrix
+
+## 🔮 Future Improvements
+
+* Deploy as a web application
+* Add deep learning models
+* Use transformer-based models
+* Improve real-time spam detection
+* Add email integration
+
+## 🤝 Contributing
+
+Contributions are welcome.
+
+1. Fork the repository
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit changes
+
+```bash
+git commit -m "Added new feature"
+```
+
+4. Push changes
+
+```bash
+git push origin feature-name
+```
+
+5. Create a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## 👤 Author
+
+**Your Name**
+
+GitHub:
+https://github.com/yourusername
